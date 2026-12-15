@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-12 00:11:18",
+  "generated_at": "2026-12-15 03:13:26",
   "inception": "2026-09-21",
   "initial_capital": 1000000,
   "main": "00631L_margin_rule",
   "started": true,
-  "trading_days": 55,
-  "last_data_date": "2026-12-10",
+  "trading_days": 58,
+  "last_data_date": "2026-12-15",
   "signal": {
-    "date": "2026-12-10",
-    "twii_close": 38880.12,
-    "ma200": 42062.57,
-    "exit_line": 41221.32,
-    "entry_line": 42903.82,
-    "distance_to_exit_pct": -5.68,
+    "date": "2026-12-15",
+    "twii_close": 36268.48,
+    "ma200": 42110.87,
+    "exit_line": 41268.65,
+    "entry_line": 42953.08,
+    "distance_to_exit_pct": -12.12,
     "hold": false,
     "next_action": "出場(空手)"
   },
-  "twii_return_pct": -18.52,
+  "twii_return_pct": -24.0,
   "accounts": {
     "00631L_margin_rule": {
       "history": [
@@ -671,6 +671,42 @@
         {
           "date": "2026-12-10",
           "close": 24.57,
+          "shares": 0,
+          "cash": 104118,
+          "market_value": 0,
+          "debt": 0,
+          "equity": 104118,
+          "margin_ratio": null,
+          "call": false,
+          "in_market": false
+        },
+        {
+          "date": "2026-12-11",
+          "close": 21.6,
+          "shares": 0,
+          "cash": 104118,
+          "market_value": 0,
+          "debt": 0,
+          "equity": 104118,
+          "margin_ratio": null,
+          "call": false,
+          "in_market": false
+        },
+        {
+          "date": "2026-12-14",
+          "close": 22.23,
+          "shares": 0,
+          "cash": 104118,
+          "market_value": 0,
+          "debt": 0,
+          "equity": 104118,
+          "margin_ratio": null,
+          "call": false,
+          "in_market": false
+        },
+        {
+          "date": "2026-12-15",
+          "close": 21.36,
           "shares": 0,
           "cash": 104118,
           "market_value": 0,
@@ -1428,6 +1464,42 @@
           "margin_ratio": null,
           "call": false,
           "in_market": false
+        },
+        {
+          "date": "2026-12-11",
+          "close": 21.6,
+          "shares": 0,
+          "cash": 104273,
+          "market_value": 0,
+          "debt": 0,
+          "equity": 104273,
+          "margin_ratio": null,
+          "call": false,
+          "in_market": false
+        },
+        {
+          "date": "2026-12-14",
+          "close": 22.23,
+          "shares": 0,
+          "cash": 104273,
+          "market_value": 0,
+          "debt": 0,
+          "equity": 104273,
+          "margin_ratio": null,
+          "call": false,
+          "in_market": false
+        },
+        {
+          "date": "2026-12-15",
+          "close": 21.36,
+          "shares": 0,
+          "cash": 104273,
+          "market_value": 0,
+          "debt": 0,
+          "equity": 104273,
+          "margin_ratio": null,
+          "call": false,
+          "in_market": false
         }
       ],
       "trades": [
@@ -2125,6 +2197,42 @@
         {
           "date": "2026-12-10",
           "close": 24.57,
+          "shares": 0,
+          "cash": 654309,
+          "market_value": 0,
+          "debt": 0,
+          "equity": 654309,
+          "margin_ratio": null,
+          "call": false,
+          "in_market": false
+        },
+        {
+          "date": "2026-12-11",
+          "close": 21.6,
+          "shares": 0,
+          "cash": 654309,
+          "market_value": 0,
+          "debt": 0,
+          "equity": 654309,
+          "margin_ratio": null,
+          "call": false,
+          "in_market": false
+        },
+        {
+          "date": "2026-12-14",
+          "close": 22.23,
+          "shares": 0,
+          "cash": 654309,
+          "market_value": 0,
+          "debt": 0,
+          "equity": 654309,
+          "margin_ratio": null,
+          "call": false,
+          "in_market": false
+        },
+        {
+          "date": "2026-12-15",
+          "close": 21.36,
           "shares": 0,
           "cash": 654309,
           "market_value": 0,
@@ -2860,6 +2968,42 @@
           "margin_ratio": null,
           "call": false,
           "in_market": true
+        },
+        {
+          "date": "2026-12-11",
+          "close": 21.6,
+          "shares": 26333,
+          "cash": 30,
+          "market_value": 568793,
+          "debt": 0,
+          "equity": 568822,
+          "margin_ratio": null,
+          "call": false,
+          "in_market": true
+        },
+        {
+          "date": "2026-12-14",
+          "close": 22.23,
+          "shares": 26333,
+          "cash": 30,
+          "market_value": 585383,
+          "debt": 0,
+          "equity": 585412,
+          "margin_ratio": null,
+          "call": false,
+          "in_market": true
+        },
+        {
+          "date": "2026-12-15",
+          "close": 21.36,
+          "shares": 26333,
+          "cash": 30,
+          "market_value": 562473,
+          "debt": 0,
+          "equity": 562503,
+          "margin_ratio": null,
+          "call": false,
+          "in_market": true
         }
       ],
       "trades": [
@@ -2885,8 +3029,8 @@
       "call": false,
       "liquidations": 0,
       "dead": false,
-      "equity": 647031,
-      "total_return_pct": -35.3,
+      "equity": 562503,
+      "total_return_pct": -43.75,
       "max_drawdown_pct": -49.29,
       "ltv": 0.0,
       "label": "00631L 現股 買進持有",
@@ -3546,6 +3690,42 @@
         {
           "date": "2026-12-10",
           "close": 91.1,
+          "shares": 0,
+          "cash": 573215,
+          "market_value": 0,
+          "debt": 0,
+          "equity": 573215,
+          "margin_ratio": null,
+          "call": false,
+          "in_market": false
+        },
+        {
+          "date": "2026-12-11",
+          "close": 86.15,
+          "shares": 0,
+          "cash": 573215,
+          "market_value": 0,
+          "debt": 0,
+          "equity": 573215,
+          "margin_ratio": null,
+          "call": false,
+          "in_market": false
+        },
+        {
+          "date": "2026-12-14",
+          "close": 87.05,
+          "shares": 0,
+          "cash": 573215,
+          "market_value": 0,
+          "debt": 0,
+          "equity": 573215,
+          "margin_ratio": null,
+          "call": false,
+          "in_market": false
+        },
+        {
+          "date": "2026-12-15",
+          "close": 85.15,
           "shares": 0,
           "cash": 573215,
           "market_value": 0,
@@ -4281,6 +4461,42 @@
           "margin_ratio": null,
           "call": false,
           "in_market": true
+        },
+        {
+          "date": "2026-12-11",
+          "close": 86.15,
+          "shares": 9086,
+          "cash": 26,
+          "market_value": 782759,
+          "debt": 0,
+          "equity": 782784,
+          "margin_ratio": null,
+          "call": false,
+          "in_market": true
+        },
+        {
+          "date": "2026-12-14",
+          "close": 87.05,
+          "shares": 9086,
+          "cash": 26,
+          "market_value": 790936,
+          "debt": 0,
+          "equity": 790962,
+          "margin_ratio": null,
+          "call": false,
+          "in_market": true
+        },
+        {
+          "date": "2026-12-15",
+          "close": 85.15,
+          "shares": 9086,
+          "cash": 26,
+          "market_value": 773673,
+          "debt": 0,
+          "equity": 773698,
+          "margin_ratio": null,
+          "call": false,
+          "in_market": true
         }
       ],
       "trades": [
@@ -4306,8 +4522,8 @@
       "call": false,
       "liquidations": 0,
       "dead": false,
-      "equity": 827760,
-      "total_return_pct": -17.22,
+      "equity": 773698,
+      "total_return_pct": -22.63,
       "max_drawdown_pct": -27.51,
       "ltv": 0.0,
       "label": "0050 現股 買進持有",
