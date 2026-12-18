@@ -1,233 +1,233 @@
 {
-  "generated_at": "2026-12-17 13:59:55",
-  "date": "2026-12-17",
+  "generated_at": "2026-12-18 13:39:58",
+  "date": "2026-12-18",
   "lookback_days": 10,
   "spike_min_lots": 50,
   "streak_min_days": 3,
   "foreign_spike": [
     {
       "rank": 1,
-      "code": "2609",
-      "name": "陽明",
-      "lots": 6115.163,
-      "trust_lots": 2721.0
+      "code": "2891",
+      "name": "中信金",
+      "lots": 144917.477,
+      "trust_lots": -212745.564
     },
     {
       "rank": 2,
-      "code": "2633",
-      "name": "台灣高鐵",
-      "lots": 5570.714,
-      "trust_lots": -3064.0
+      "code": "2880",
+      "name": "華南金",
+      "lots": 140401.43,
+      "trust_lots": -151299.356
     },
     {
       "rank": 3,
-      "code": "2615",
-      "name": "萬海",
-      "lots": 5144.014,
-      "trust_lots": -239.37
+      "code": "2886",
+      "name": "兆豐金",
+      "lots": 103537.094,
+      "trust_lots": -114644.831
     },
     {
       "rank": 4,
-      "code": "2881",
-      "name": "富邦金",
-      "lots": 4901.916,
-      "trust_lots": 954.581
+      "code": "2890",
+      "name": "永豐金",
+      "lots": 37736.201,
+      "trust_lots": -46920.667
     },
     {
       "rank": 5,
-      "code": "2880",
-      "name": "華南金",
-      "lots": 4347.205,
-      "trust_lots": -8562.045
+      "code": "2449",
+      "name": "京元電子",
+      "lots": 32876.529,
+      "trust_lots": -31789.819
     },
     {
       "rank": 6,
-      "code": "2464",
-      "name": "盟立",
-      "lots": 4009.143,
-      "trust_lots": 20.0
+      "code": "2887",
+      "name": "台新新光金",
+      "lots": 28853.551,
+      "trust_lots": -23392.769
     },
     {
       "rank": 7,
-      "code": "3704",
-      "name": "合勤控",
-      "lots": 3987.615,
-      "trust_lots": 0.0
+      "code": "2618",
+      "name": "長榮航",
+      "lots": 26811.566,
+      "trust_lots": -32353.072
     },
     {
       "rank": 8,
-      "code": "3706",
-      "name": "神達",
-      "lots": 3939.204,
-      "trust_lots": 425.0
+      "code": "2105",
+      "name": "正新",
+      "lots": 23406.394,
+      "trust_lots": -25614.631
     },
     {
       "rank": 9,
-      "code": "2892",
-      "name": "第一金",
-      "lots": 2863.288,
-      "trust_lots": -4946.206
+      "code": "2883",
+      "name": "凱基金",
+      "lots": 22754.809,
+      "trust_lots": -14454.249
     },
     {
       "rank": 10,
-      "code": "2301",
-      "name": "光寶科",
-      "lots": 2763.864,
-      "trust_lots": 382.028
+      "code": "1303",
+      "name": "南亞",
+      "lots": 18644.993,
+      "trust_lots": -29382.536
     }
   ],
   "trust_spike": [
     {
       "rank": 1,
-      "code": "2344",
-      "name": "華邦電",
-      "lots": 25091.638,
-      "foreign_lots": -10153.157
+      "code": "1301",
+      "name": "台塑",
+      "lots": 122739.416,
+      "foreign_lots": -132318.145
     },
     {
       "rank": 2,
-      "code": "3036",
-      "name": "文曄",
-      "lots": 14140.511,
-      "foreign_lots": -12139.422
+      "code": "2303",
+      "name": "聯電",
+      "lots": 28887.927,
+      "foreign_lots": -32040.581
     },
     {
       "rank": 3,
-      "code": "2313",
-      "name": "華通",
-      "lots": 6011.519,
-      "foreign_lots": -14468.551
+      "code": "6505",
+      "name": "台塑化",
+      "lots": 27297.516,
+      "foreign_lots": -27443.448
     },
     {
       "rank": 4,
-      "code": "8926",
-      "name": "台汽電",
-      "lots": 4358.0,
-      "foreign_lots": -1170.431
+      "code": "2382",
+      "name": "廣達",
+      "lots": 23235.687,
+      "foreign_lots": -19456.023
     },
     {
       "rank": 5,
-      "code": "2501",
-      "name": "國建",
-      "lots": 2238.0,
-      "foreign_lots": -2380.572
+      "code": "3702",
+      "name": "大聯大",
+      "lots": 18608.011,
+      "foreign_lots": -15617.009
     },
     {
       "rank": 6,
-      "code": "2382",
-      "name": "廣達",
-      "lots": 2096.126,
-      "foreign_lots": -928.639
+      "code": "3036",
+      "name": "文曄",
+      "lots": 15730.271,
+      "foreign_lots": -10333.03
     },
     {
       "rank": 7,
-      "code": "6669",
-      "name": "緯穎",
-      "lots": 1924.865,
-      "foreign_lots": -2375.806
+      "code": "3706",
+      "name": "神達",
+      "lots": 15510.743,
+      "foreign_lots": -12385.695
     },
     {
       "rank": 8,
-      "code": "2377",
-      "name": "微星",
-      "lots": 1544.0,
-      "foreign_lots": 40.677
+      "code": "2317",
+      "name": "鴻海",
+      "lots": 13271.665,
+      "foreign_lots": 2891.897
     },
     {
       "rank": 9,
-      "code": "3231",
-      "name": "緯創",
-      "lots": 1331.95,
-      "foreign_lots": -11528.893
+      "code": "2408",
+      "name": "南亞科",
+      "lots": 11645.649,
+      "foreign_lots": -19014.98
     },
     {
       "rank": 10,
-      "code": "2449",
-      "name": "京元電子",
-      "lots": 1284.0,
-      "foreign_lots": 765.296
+      "code": "2882",
+      "name": "國泰金",
+      "lots": 8846.029,
+      "foreign_lots": -8199.573
     }
   ],
   "both_buying": [
     {
       "rank": 1,
-      "code": "2609",
-      "name": "陽明",
-      "foreign_lots": 6115.163,
-      "trust_lots": 2721.0,
-      "combined_lots": 8836.163
+      "code": "2317",
+      "name": "鴻海",
+      "foreign_lots": 2891.897,
+      "trust_lots": 13271.665,
+      "combined_lots": 16163.562000000002
     },
     {
       "rank": 2,
-      "code": "2881",
-      "name": "富邦金",
-      "foreign_lots": 4901.916,
-      "trust_lots": 954.581,
-      "combined_lots": 5856.497
+      "code": "6285",
+      "name": "啟碁",
+      "foreign_lots": 6522.867,
+      "trust_lots": 5834.041,
+      "combined_lots": 12356.908
     },
     {
       "rank": 3,
-      "code": "2027",
-      "name": "大成鋼",
-      "foreign_lots": 1581.032,
-      "trust_lots": 4248.0,
-      "combined_lots": 5829.032
+      "code": "3231",
+      "name": "緯創",
+      "foreign_lots": 2019.061,
+      "trust_lots": 8808.42,
+      "combined_lots": 10827.481
     },
     {
       "rank": 4,
-      "code": "2317",
-      "name": "鴻海",
-      "foreign_lots": 4635.68,
-      "trust_lots": 66.693,
-      "combined_lots": 4702.3730000000005
+      "code": "2002",
+      "name": "中鋼",
+      "foreign_lots": 4283.098,
+      "trust_lots": 5496.052,
+      "combined_lots": 9779.15
     },
     {
       "rank": 5,
-      "code": "3706",
-      "name": "神達",
-      "foreign_lots": 3939.204,
-      "trust_lots": 425.0,
-      "combined_lots": 4364.204
+      "code": "1101",
+      "name": "台泥",
+      "foreign_lots": 3935.795,
+      "trust_lots": 3279.038,
+      "combined_lots": 7214.8330000000005
     },
     {
       "rank": 6,
-      "code": "6285",
-      "name": "啟碁",
-      "foreign_lots": 2296.016,
-      "trust_lots": 1889.0,
-      "combined_lots": 4185.016
+      "code": "2464",
+      "name": "盟立",
+      "foreign_lots": 5060.007,
+      "trust_lots": 410.0,
+      "combined_lots": 5470.007
     },
     {
       "rank": 7,
-      "code": "2464",
-      "name": "盟立",
-      "foreign_lots": 4009.143,
-      "trust_lots": 20.0,
-      "combined_lots": 4029.143
+      "code": "5388",
+      "name": "中磊",
+      "foreign_lots": 3514.05,
+      "trust_lots": 210.752,
+      "combined_lots": 3724.802
     },
     {
       "rank": 8,
-      "code": "2610",
-      "name": "華航",
-      "foreign_lots": 660.429,
-      "trust_lots": 2884.0,
-      "combined_lots": 3544.429
+      "code": "2609",
+      "name": "陽明",
+      "foreign_lots": 1087.092,
+      "trust_lots": 1946.905,
+      "combined_lots": 3033.9970000000003
     },
     {
       "rank": 9,
-      "code": "2301",
-      "name": "光寶科",
-      "foreign_lots": 2763.864,
-      "trust_lots": 382.028,
-      "combined_lots": 3145.892
+      "code": "6116",
+      "name": "彩晶",
+      "foreign_lots": 2898.999,
+      "trust_lots": 17.639,
+      "combined_lots": 2916.638
     },
     {
       "rank": 10,
-      "code": "1795",
-      "name": "美時",
-      "foreign_lots": 2103.56,
-      "trust_lots": 826.0,
-      "combined_lots": 2929.56
+      "code": "4576",
+      "name": "大銀微系統",
+      "foreign_lots": 2194.673,
+      "trust_lots": 3.0,
+      "combined_lots": 2197.673
     }
   ],
   "streak_buying": [
@@ -236,80 +236,80 @@
       "code": "2412",
       "name": "中華電",
       "streak_days": 10,
-      "streak_total_lots": 43391.9,
-      "today_lots": 1567.485
+      "streak_total_lots": 35245.005,
+      "today_lots": 1704.754
     },
     {
       "rank": 2,
-      "code": "9933",
-      "name": "中鼎",
-      "streak_days": 10,
-      "streak_total_lots": 14612.189,
-      "today_lots": 1248.475
-    },
-    {
-      "rank": 3,
       "code": "2548",
       "name": "華固",
       "streak_days": 10,
-      "streak_total_lots": 8270.836,
-      "today_lots": 1783.767
+      "streak_total_lots": 9301.18,
+      "today_lots": 1828.761
+    },
+    {
+      "rank": 3,
+      "code": "2376",
+      "name": "技嘉",
+      "streak_days": 10,
+      "streak_total_lots": 9225.023000000001,
+      "today_lots": 775.2750000000001
     },
     {
       "rank": 4,
       "code": "2851",
       "name": "中再保",
       "streak_days": 10,
-      "streak_total_lots": 4936.173,
-      "today_lots": 1354.203
+      "streak_total_lots": 6404.643,
+      "today_lots": 1880.1400000000003
     },
     {
       "rank": 5,
       "code": "9910",
       "name": "豐泰",
       "streak_days": 10,
-      "streak_total_lots": 4162.792,
-      "today_lots": 1265.704
+      "streak_total_lots": 4282.527,
+      "today_lots": 479.612
     },
     {
       "rank": 6,
-      "code": "2597",
-      "name": "潤弘",
-      "streak_days": 10,
-      "streak_total_lots": 2307.939,
-      "today_lots": 94.26999999999998
-    },
-    {
-      "rank": 7,
-      "code": "1232",
-      "name": "大統益",
-      "streak_days": 10,
-      "streak_total_lots": 1194.56,
-      "today_lots": 202.028
-    },
-    {
-      "rank": 8,
       "code": "6670",
       "name": "復盛應用",
       "streak_days": 10,
-      "streak_total_lots": 1084.7160000000001,
-      "today_lots": 361.403
+      "streak_total_lots": 1191.548,
+      "today_lots": 188.286
+    },
+    {
+      "rank": 7,
+      "code": "6579",
+      "name": "研揚",
+      "streak_days": 10,
+      "streak_total_lots": 999.947,
+      "today_lots": 402.128
+    },
+    {
+      "rank": 8,
+      "code": "3413",
+      "name": "京鼎",
+      "streak_days": 10,
+      "streak_total_lots": 838.7090000000001,
+      "today_lots": 96.983
     },
     {
       "rank": 9,
       "code": "1522",
       "name": "堤維西",
       "streak_days": 10,
-      "streak_total_lots": 782.5120000000001,
-      "today_lots": 36.747
+      "streak_total_lots": 811.654,
+      "today_lots": 113.661
     },
     {
       "rank": 10,
-      "code": "3413",
-      "name": "京鼎",
+      "code": "6869",
+      "name": "雲豹能源",
       "streak_days": 10,
-      "streak_total_lots": 744.623,
-      "today_lots": 121.396
+      "streak_total_lots": 771.51,
+      "today_lots": 49.005
     }
   ]
 }
